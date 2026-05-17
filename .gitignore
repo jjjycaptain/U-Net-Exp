@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments and local secrets
+.venv/
+venv/
+.env
+
+# Data and runtime logs
+data/
+logs/
+
+# Large model weights are distributed separately.
+checkpoints/*
+!checkpoints/.gitkeep
+
+# The report is maintained locally and is not part of the repository.
+reports/
+
